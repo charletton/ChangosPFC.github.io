@@ -1,0 +1,399 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+    background: #000;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* HERO / SECTION */
+.hero,
+.location-section {
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #111 0%, #000 70%);
+    padding: 60px 70px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* NAVBAR (estilo ubicación) */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 70px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff1e1e;
+    text-transform: uppercase;
+}
+
+.logo span {
+    color: white;
+}
+
+.menu {
+    display: flex;
+    gap: 35px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ff1e1e;
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.left {
+    flex: 1;
+    min-width: 320px;
+    max-width: 550px;
+    z-index: 2;
+}
+
+/* TEXT */
+.subtitle,
+.tagline {
+    color: #ff1e1e;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.title {
+    font-size: 72px;
+    line-height: 0.95;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.title span,
+.title .red {
+    color: #ff1e1e;
+}
+
+.description {
+    color: #aaa;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary {
+    background: #ff1e1e;
+    color: white;
+}
+
+.secondary {
+    border: 2px solid #ff1e1e;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+/* RIGHT SIDE */
+.right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 350px;
+    position: relative;
+}
+
+.rightAbout {
+    flex: 1;
+    min-width: 320px;
+    max-width: 650px;
+}
+
+/* HERO IMAGE */
+.fighter-img {
+    width: 650px;
+    height: 650px;
+    object-fit: contain;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.profile-img {
+  transition: transform 0.7s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.1);
+}
+
+/* MAP */
+.map-container {
+    width: 100%;
+    height: 500px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 2px solid rgba(255, 0, 0, 0.3);
+    box-shadow: 0 0 30px rgba(255, 0, 0, 0.2);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    filter: grayscale(1) contrast(1.1);
+}
+
+/* INFO BOX */
+.info-box {
+    background: #141414;
+    border-left: 4px solid #ff1e1e;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.info-box h3 {
+    color: #ff1e1e;
+    margin-bottom: 8px;
+}
+
+.info-box p {
+    color: #aaa;
+    line-height: 1.7;
+}
+
+/* STATS */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-top: 80px;
+    text-align: center;
+}
+
+.stat {
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    padding-left: 20px;
+}
+
+.stat:first-child {
+    border-left: none;
+}
+
+.stat h3 {
+    color: #ff1e1e;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.stat p {
+    color: #aaa;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* DECORATION */
+.brush-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 350px;
+    height: 180px;
+    background: linear-gradient(45deg, rgba(255, 0, 0, 0.8), transparent);
+    transform: skewY(-10deg);
+    opacity: 0.7;
+}
+
+.brush-bottom {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 350px;
+    height: 180px;
+    background: linear-gradient(45deg, transparent, rgba(255, 0, 0, 0.8));
+    transform: skewY(-10deg);
+    opacity: 0.7;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+    .content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left {
+        max-width: 100%;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .title {
+        font-size: 58px;
+    }
+
+    .fighter-img {
+        width: 450px;
+        height: 450px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .hero,
+    .location-section {
+        padding: 30px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .title {
+        font-size: 45px;
+    }
+
+    .fighter-img {
+        width: 320px;
+        height: 320px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .map-container {
+        height: 350px;
+    }
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 0 50px rgba(255, 0, 0, 0.25);
+}
+
+
+.red-box {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 3px solid #ff1e1e;
+    border-radius: 30px;
+    top: 20px;
+    left: 20px;
+    opacity: 0.8;
+}
+
+.profile-container {
+    position: relative;
+    width: 480px;
+    height: 580px;
+    margin: auto;
+}
+
+
+.about-section {
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #111 0%, #000 80%);
+    padding: 60px 70px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Cards de about.html */
+
+.card {
+    background: #111;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-top: 3px solid #ff1e1e;
+    padding: 25px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: #ff1e1e;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #999;
+    font-size: 12px;
+    text-transform: uppercase;
+    line-height: 1.5;
+}
+
+
+.brush-top,
+.brush-bottom {
+  pointer-events: none;
+}
